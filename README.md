@@ -6,14 +6,18 @@ Más de tres años como consultor en ALTEN (Android para CCMA/3Cat en móvil y A
 
 ## Apps y juegos publicados
 
-| Proyecto | Qué es | Tecnología | Dónde |
-| --- | --- | --- | --- |
-| **TDTFlow** | TV y radio en abierto de España, para móvil y Android TV | Kotlin, Compose, Media3 | [Google Play](https://play.google.com/store/apps/details?id=com.pedrogm.tdtflow) · [código](https://github.com/PedroGM80/TDTFlow) |
-| **Tarot Gitano** | Tiradas de tarot con la baraja gitana tradicional | Kotlin, Compose | [Google Play](https://play.google.com/store/apps/details?id=dev.pgm.gypsytarot) |
-| **PoemBox** | Escribir y analizar poesía con métrica española | Kotlin, Compose, IA en el dispositivo | [Google Play](https://play.google.com/store/apps/details?id=dev.pgm.poembox) |
-| **FaceSpeak** | Comunicación aumentativa con gestos de la cara | Kotlin, ML Kit, TTS | [Google Play](https://play.google.com/store/apps/details?id=dev.pgm.facespeak) |
-| **Farolero** | Survivors-like 2D: ilumina la noche cerrando círculos de fuego | Godot 4 | [Google Play](https://play.google.com/store/apps/details?id=com.teckelsoft.farolero) |
-| **Cat Jump Barrels** | Plataformas arcade retro, en escritorio y navegador | Kotlin Multiplatform, Compose | [Jugar en el navegador](https://pedrogm80.github.io/CatJumpsBarrels/) · [código](https://github.com/PedroGM80/CatJumpsBarrels) |
+- **TDTFlow**: TV y radio en abierto de España, en el móvil y en Android TV. Kotlin, Compose y Media3.
+  [Descargar en Google Play](https://play.google.com/store/apps/details?id=com.pedrogm.tdtflow) · [Código](https://github.com/PedroGM80/TDTFlow)
+- **Tarot Gitano**: tiradas de tarot con la baraja gitana tradicional. Kotlin y Compose.
+  [Descargar en Google Play](https://play.google.com/store/apps/details?id=dev.pgm.gypsytarot)
+- **PoemBox**: escribir y analizar poesía con métrica española. Kotlin, Compose e IA en el dispositivo.
+  [Descargar en Google Play](https://play.google.com/store/apps/details?id=dev.pgm.poembox)
+- **FaceSpeak**: comunicación aumentativa con gestos de la cara. Kotlin, ML Kit y TTS.
+  [Descargar en Google Play](https://play.google.com/store/apps/details?id=dev.pgm.facespeak)
+- **Farolero**: survivors-like 2D en el que iluminas la noche cerrando círculos de fuego. Godot 4.
+  [Descargar en Google Play](https://play.google.com/store/apps/details?id=com.teckelsoft.farolero)
+- **Cat Jump Barrels**: plataformas arcade retro para escritorio y navegador. Kotlin Multiplatform y Compose.
+  [Jugar gratis en el navegador](https://pedrogm80.github.io/CatJumpsBarrels/) · [Código](https://github.com/PedroGM80/CatJumpsBarrels)
 
 ## Cómo trabajo
 
