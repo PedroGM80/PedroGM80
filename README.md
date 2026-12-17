@@ -15,11 +15,6 @@ Más de tres años como consultor en ALTEN (Android para CCMA/3Cat en móvil y A
 | **Farolero** | Survivors-like 2D: ilumina la noche cerrando círculos de fuego | Godot 4 | [Google Play](https://play.google.com/store/apps/details?id=com.teckelsoft.farolero) |
 | **Cat Jump Barrels** | Plataformas arcade retro, en escritorio y navegador | Kotlin Multiplatform, Compose | [Jugar en el navegador](https://pedrogm80.github.io/CatJumpsBarrels/) · [código](https://github.com/PedroGM80/CatJumpsBarrels) |
 
-## Otros proyectos en abierto
-
-- [PataLog](https://github.com/PedroGM80/PataLog): asistente de transcripción para consultas veterinarias con IA 100 % local (Whisper + Ollama).
-- [smart-web-test-ai](https://github.com/PedroGM80/smart-web-test-ai): pruebas web automáticas con IA local (Ollama + Playwright), sin APIs externas.
-
 ## Cómo trabajo
 
 - Arquitectura limpia, SOLID y corrutinas en Kotlin.
