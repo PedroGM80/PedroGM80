@@ -1,78 +1,31 @@
-<h1 align="center">Hola 👋, soy Pedro</h1>
-<h3 align="center">Desarrollador de software apasionado desde España</h3>
+# Pedro Gallego Morales
 
-<hr>
+Desarrollador Android y Kotlin Multiplatform en San Fernando (Cádiz). Publico mis apps y juegos con la marca **TeckelSoft**.
 
-### 🌐 Conecta conmigo:
+Más de tres años como consultor en ALTEN (Android para CCMA/3Cat en móvil y Android TV, y QA y datos con Python). Certificaciones **Kotlin Expert** y **Compose Expert** de DevExpert.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/pedro-gallego-morales-5978b0b2/overlay/about-this-profile/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="40" width="40" />
-  </a>
-  <a href="https://discord.gg/pedro13" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="Discord" height="40" width="40" />
-  </a>
-</p>
+## Apps y juegos publicados
 
-<hr>
+| Proyecto | Qué es | Tecnología | Dónde |
+| --- | --- | --- | --- |
+| **TDTFlow** | TV y radio en abierto de España, para móvil y Android TV | Kotlin, Compose, Media3 | [Google Play](https://play.google.com/store/apps/details?id=com.pedrogm.tdtflow) · [código](https://github.com/PedroGM80/TDTFlow) |
+| **Tarot Gitano** | Tiradas de tarot con la baraja gitana tradicional | Kotlin, Compose | [Google Play](https://play.google.com/store/apps/details?id=dev.pgm.gypsytarot) |
+| **PoemBox** | Escribir y analizar poesía con métrica española | Kotlin, Compose, IA en el dispositivo | [Google Play](https://play.google.com/store/apps/details?id=dev.pgm.poembox) |
+| **FaceSpeak** | Comunicación aumentativa con gestos de la cara | Kotlin, ML Kit, TTS | [Google Play](https://play.google.com/store/apps/details?id=dev.pgm.facespeak) |
+| **Farolero** | Survivors-like 2D: ilumina la noche cerrando círculos de fuego | Godot 4 | [Google Play](https://play.google.com/store/apps/details?id=com.teckelsoft.farolero) |
+| **Cat Jump Barrels** | Plataformas arcade retro, en escritorio y navegador | Kotlin Multiplatform, Compose | [Jugar en el navegador](https://pedrogm80.github.io/CatJumpsBarrels/) · [código](https://github.com/PedroGM80/CatJumpsBarrels) |
 
-### 📊 Estadísticas de GitHub:
+## Otros proyectos en abierto
 
-<div align="center" style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;">
-  <img src="https://github-readme-stats.vercel.app/api?username=PedroGM80&show_icons=true&count_private=true&hide_title=true&theme=radical" alt="Pedro's GitHub Stats" width="50%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroGM80&layout=pie&theme=radical&hide=html,css,c,cs" alt="Top Languages" width="25%" />
-</div>
+- [PataLog](https://github.com/PedroGM80/PataLog): asistente de transcripción para consultas veterinarias con IA 100 % local (Whisper + Ollama).
+- [smart-web-test-ai](https://github.com/PedroGM80/smart-web-test-ai): pruebas web automáticas con IA local (Ollama + Playwright), sin APIs externas.
 
-<hr>
+## Cómo trabajo
 
-### 🛠️ Tecnologías y herramientas:
+- Arquitectura limpia, SOLID y corrutinas en Kotlin.
+- CI en GitHub Actions: lint, tests, cobertura y una prueba que instala la release minificada en un emulador antes de subir nada a Google Play.
+- IA local siempre que se puede: sin enviar datos del usuario fuera del dispositivo.
 
-<p align="center">
-  <a href="https://developer.android.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="40" height="40"/>
-  </a>
-  <a href="https://kotlinlang.org" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="Kotlin" width="40" height="40"/>
-  </a>
-  <a href="https://www.java.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/>
-  </a>
-  <a href="https://www.python.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40"/>
-  </a>
-</p>
+## Contacto
 
-<p align="center">
-  <a href="https://www.oracle.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" alt="Oracle" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="40" height="40"/>
-  </a>
-  <a href="https://www.photoshop.com/en" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="Photoshop" width="40" height="40"/>
-  </a>
-  <a href="https://unity.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="Unity" width="40" height="40"/>
-  </a>
-</p>
-
-<hr>
+[LinkedIn](https://www.linkedin.com/in/pedro-gallego-morales-5978b0b2/) · [TeckelSoft](https://pedrogm80.github.io/)
